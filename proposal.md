@@ -27,6 +27,8 @@ The live page (`https://ahmed6770.github.io/dot-bookstore-page/`) is a basic sta
 * Reach **SEO 100** by adding meta descriptions and proper headings.
 * Reach **Best Practices 100 and Accessibility 95+** with HTTPS, a favicon, and `alt` text.
 
+We will also re-run Lighthouse on mobile after each phase to make sure scores stay above target.
+
 ## 4. Proposed site
 
 * **Home & About (Static):** Fast HTML and CSS since store info rarely changes.
